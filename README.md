@@ -22,7 +22,7 @@ Greater label corruption was also associated with increased binary cross-entropy
 
 - **`scripts/`** — connectome extraction and diagnostics (`cartographer.py`, `first_sniff.py`), clean pilot training (`hippie_pavlov.py`), and the controlled poisoning study (`hippie_bad_trip.py`).
 - **`data/`** — experiment configuration files, training-label records, test predictions, results and summaries. For full retraining, also include the original `subgraph.npz` and `readout.npz` files.
-- **`environment/`** — recorded Conda and Python dependency snapshots.
+- **`environments/`** — recorded Conda and Python dependency snapshots.
 - **`AUDIT_REPORT.md`** — independent consistency checks against the saved experimental predictions.
 - **`paper/`** — manuscript, if included in this repository.
 
