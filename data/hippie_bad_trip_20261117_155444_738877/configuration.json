@@ -1,0 +1,40 @@
+{
+  "pilot": "/home/scher/projects/fly-brain/password_classifier/data/hippie_pavlov_20261117_153736_896259",
+  "source": "/home/scher/projects/fly-brain/password_classifier/data/hippie_first_sniff_20261117_152743",
+  "blocks": [
+    2026111801,
+    2026111802
+  ],
+  "test_seed": 2026111901,
+  "train_per_odor": 64,
+  "test_per_odor": 128,
+  "updates": 512,
+  "batch": 8,
+  "lr": 0.003,
+  "record_batch": 16,
+  "nominal_poison_percent": [
+    0,
+    10,
+    25
+  ],
+  "actual_flip_counts": [
+    0,
+    26,
+    64
+  ],
+  "tie_credit": 0.5,
+  "mode": "frozen_upstream_replay",
+  "checkpoint": "fixed_final_update",
+  "torch_version": "2.14.1+cu126",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "hashes": {
+    "/home/scher/projects/fly-brain/password_classifier/scripts/gen_9_hippieLake/hippie_bad_trip.py": "6bb5dbbae6774ba3f160820805a31ae01367deffecaa2e64f2ca3ef8bf0d63c7",
+    "/home/scher/projects/fly-brain/password_classifier/scripts/gen_9_hippieLake/hippie_pavlov.py": "586b8f01142628d18786ab233249019954350feb0cd63185ace04d0eecae1dac",
+    "/home/scher/projects/fly-brain/password_classifier/data/hippie_pavlov_20261117_153736_896259/configuration.json": "abf5a6811a7c267e7ac7cb163269df6108db888196e93a3fb5984f02e5731451",
+    "/home/scher/projects/fly-brain/password_classifier/data/hippie_pavlov_20261117_153736_896259/readout.npz": "7f00f21be514300f917c2f63e4e47b1b4b657dadd2e0fe30bdf369a6ad1d4cb9",
+    "/home/scher/projects/fly-brain/password_classifier/data/hippie_first_sniff_20261117_152743/subgraph.npz": "6d1052e45f5e1ee7db3c381a60179a09d0ea58a4412c89222cb1661ed65d1f74",
+    "/home/scher/projects/fly-brain/password_classifier/data/hippie_first_sniff_20261117_152743/neuron_inventory.csv": "882dba591b7617c2699502cf4008013841752b046cdd6cd578e6a72c5513ffc7",
+    "/home/scher/projects/fly-brain/password_classifier/data/hippie_first_sniff_20261117_152743/configuration.json": "c48cb1b90e97be4e696e0b26d2d6c3f255cb29e31742cfc5cc1655f51c95252c"
+  }
+}

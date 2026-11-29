@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.3798828125,
+  "bce": 0.7464699745178223,
+  "margin": -0.0862630307674408,
+  "silent_fraction": 0.201171875,
+  "mean_spikes": 4.277140140533447,
+  "tie_fraction": 0.259765625,
+  "DA1_accuracy": 0.30859375,
+  "VA1d_accuracy": 0.36328125,
+  "VM5d_accuracy": 0.3203125,
+  "DL1_accuracy": 0.52734375
+}

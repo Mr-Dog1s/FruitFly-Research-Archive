@@ -1,0 +1,35 @@
+{
+    "generation": "9.1_hippieLake",
+    "experiment": "First Sniff",
+    "neurons": 9037,
+    "connections": 812753,
+    "channels": [
+        "DA1",
+        "VA1d",
+        "VM5d",
+        "DL1"
+    ],
+    "channel_sizes": {
+        "DA1": 126,
+        "VA1d": 97,
+        "VM5d": 67,
+        "DL1": 69
+    },
+    "intensities": [
+        25,
+        50,
+        100
+    ],
+    "repeats": 4,
+    "exposure_ms": 100,
+    "dt": 0.1,
+    "seed": 20261117,
+    "training": false,
+    "hemispheres": "bilateral",
+    "weight_scale": 0.275,
+    "poisson_scale": 250.0,
+    "tau_mem": 20.0,
+    "tau_syn": 5.0,
+    "delay_steps": 18,
+    "refractory_steps": 22
+}
