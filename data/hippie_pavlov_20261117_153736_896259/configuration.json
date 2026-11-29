@@ -1,0 +1,33 @@
+{
+  "source": "/home/scher/projects/fly-brain/password_classifier/data/hippie_first_sniff_20261117_152743",
+  "updates": 512,
+  "batch": 8,
+  "record_batch": 16,
+  "train_per_odor": 64,
+  "val_per_odor": 32,
+  "seed": 20261117,
+  "interval": 64,
+  "lr": 0.003,
+  "mode": "frozen_upstream_replay",
+  "channels": [
+    "DA1",
+    "VA1d",
+    "VM5d",
+    "DL1"
+  ],
+  "labels": [
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "dt": 0.1,
+  "steps": 1000,
+  "temperature": 0.25,
+  "weight_bounds": [
+    0.5,
+    1.5
+  ],
+  "surrogate_scale": 0.1,
+  "delay_queue": 19
+}
